@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Disallow admin or CMS paths if added in future
+# Disallow: /admin/
+
+Sitemap: https://saitrophiesports.in/sitemap.xml
+
